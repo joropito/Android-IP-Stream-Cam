@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "2.2.0",
+  "versionCode": 45,
+  "versionName": "2.2.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "JSON remoto solo se aplica automáticamente al iniciar si tiene 'force: true' (si no, solo a demanda con Recargar); config default actualizada a 1080p 25fps, keyframe 1s, 4500 kbps, trasera wide y AAC 96k; deduplica lentes repetidos (ej. doble F1 en Samsung SM-A715F) y auto-oculta la barra de navegación tras 1.5s si reaparece."
+  "notes": "Auto-escala el modal de configuración web para evitar scroll en 5–6 columnas, amplía el área táctil del deslizador de desbloqueo en el teléfono, muestra la IP en el título de cada cámara, agrega punto rojo LIVE en la lista superior de cámaras y mejora el discovery (beacons cada 10s, TTL 120s)."
 }

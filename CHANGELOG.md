@@ -1,5 +1,11 @@
 # Changelog (Últimos 10 releases)
 
+## v2.2.1 (versionCode 45)
+- **Modal de config web auto-escalable:** `fitCfgModal()` escala el modal automáticamente para que entre sin scroll vertical incluso en bloques angostos (5–6 columnas).
+- **Deslizador de desbloqueo más cómodo:** área táctil ampliada a `64dp` en `activity_main.xml`.
+- **IP en el título de cada cámara** + **punto de estado (`LIVE` rojo / `WARN` ámbar / `IDLE` gris)** en la lista superior de cámaras de la Matriz.
+- **Discovery más estable:** beacons cada `10 s` y timeout ampliado a `120 s` para que ninguna cámara desaparezca por un paquete UDP perdido.
+
 ## v2.2.0 (versionCode 44)
 - **JSON remoto con flag `"force": true`:** al iniciar la app solo aplica el JSON remoto si la sección tiene `"force": true`; en caso contrario se aplica únicamente a demanda al presionar **Recargar** en la app o en la web.
 - **Perfil `default` actualizado:** `1080p`, `25 fps`, keyframe `1s`, `4500 kbps`, lente `back_wide` (trasera wide) y audio `AAC 96k`.
