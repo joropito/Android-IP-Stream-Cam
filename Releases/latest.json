@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.3.3",
+  "versionCode": 9,
+  "versionName": "1.3.4",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Auto-updater más confiable: evita caché de GitHub Raw, sincroniza el APK a disco antes de lanzar el instalador y valida integridad."
+  "notes": "Corrige el cambio de cámara desde el perfil usando onCameraOpened(), marca la cámara actual en el popup en vivo y unifica los nombres de lentes entre Ajustes y el selector en vivo."
 }

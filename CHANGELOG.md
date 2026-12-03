@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v1.3.4 (versionCode 9)
+- Corrige el cambio de cámara al guardar un perfil (aplica el lente elegido en `CameraCallbacks.onCameraOpened()` sin condiciones de carrera).
+- El popup de selección de cámara en vivo ahora marca la cámara actualmente activa.
+- Nombres de lentes unificados (`Trasera • 1x`, `Trasera • Wide`, `Trasera • Tele`, `Frontal • 1x`, `Frontal • Wide`) entre Ajustes y el selector en vivo.
+
 ## v1.3.3 (versionCode 8)
 - Auto-updater más confiable: evita caché de GitHub Raw (`?t=...`), usa nombre de archivo único con `sync()` a disco y valida el tamaño del APK antes de abrir el instalador de Android.
 
