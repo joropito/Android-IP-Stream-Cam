@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "2.3.0",
+  "versionCode": 49,
+  "versionName": "2.3.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Reescribe la lógica de perfiles y JSON remoto: perfil único autoConnectProfile, control determinista por configRevision + force + replaceProfiles (no pisa cambios locales al reiniciar) y botón Sync Config en la Matriz para elegir qué cámaras sincronizar."
+  "notes": "Corrige la sobreexposición en la auto-calibración de color: separa balance de blancos (RGB normalizado por luminancia) del ajuste suave de brillo/contraste e ignora píxeles quemados o negros puros."
 }

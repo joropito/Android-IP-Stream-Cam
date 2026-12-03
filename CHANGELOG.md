@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.3.1 (versionCode 49)
+- **Fix auto-calibración de color (sobreexposición):** separa la ganancia RGB (ahora normalizada por luminancia para corregir solo balance de blancos) del ajuste suave de brillo (`±0.15`) y contraste (`0.85–1.18`), e ignora píxeles quemados (`>240`) o negros puros (`<15`) al muestrear la imagen.
+
 ## v2.3.0 (versionCode 48)
 - **Reescritura de perfiles y JSON remoto:**
   - **Perfil único de auto-conexión (`autoConnectProfile`):** reemplaza el flag `autoStart` por perfil por una única selección global (o ninguno) en la app, la web y el JSON remoto.
