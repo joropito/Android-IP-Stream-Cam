@@ -1,42 +1,56 @@
 {
-  "version": 1,
-  "defaultProfile": "default",
-  "forceProfile": "",
-  "profiles": [
-    {
-      "name": "default",
-      "host": "192.168.68.21",
-      "port": 9000,
-      "latencyMs": 20,
-      "streamId": "",
-      "passphrase": "",
-      "keyLengthBits": 128,
-      "resolution": "1080p",
-      "fps": 60,
-      "videoBitrateKbps": 4500,
-      "keyframeIntervalSec": 1,
-      "codec": "H264",
-      "orientation": "landscape",
-      "camera": "front_main",
-      "adaptiveBitrate": true,
-      "autoStart": true,
-      "audioMode": "aac_96_mono"
+  "devices": {
+    "default": {
+      "cameraName": "SRT-Cam",
+      "webPort": 2273,
+      "forceProfile": "default",
+      "profiles": [
+        {
+          "name": "default",
+          "host": "192.168.1.10",
+          "port": 9000,
+          "latencyMs": 120,
+          "streamId": "",
+          "passphrase": "",
+          "keyLengthBits": 128,
+          "resolution": "1080p",
+          "fps": 30,
+          "videoBitrateKbps": 4500,
+          "keyframeIntervalSec": 2,
+          "codec": "H264",
+          "camera": "back_main",
+          "orientation": "landscape",
+          "audioMode": "aac_96_mono",
+          "adaptiveBitrate": true,
+          "autoStart": true
+        }
+      ]
     },
-    {
-      "name": "test",
-      "host": "192.168.11.16",
-      "port": 9000,
-      "latencyMs": 20,
-      "resolution": "1080p",
-      "fps": 60,
-      "videoBitrateKbps": 4500,
-      "keyframeIntervalSec": 1,
-      "codec": "H264",
-      "orientation": "landscape",
-      "camera": "back_wide",
-      "adaptiveBitrate": true,
-      "autoStart": false,
-      "audioMode": "video_only"
+    "a1b2c3d4": {
+      "cameraName": "Cam-1-Escenario",
+      "webPort": 2273,
+      "forceProfile": "cam1",
+      "profiles": [
+        {
+          "name": "cam1",
+          "host": "192.168.1.10",
+          "port": 9001,
+          "latencyMs": 120,
+          "streamId": "",
+          "passphrase": "",
+          "keyLengthBits": 128,
+          "resolution": "1080p",
+          "fps": 30,
+          "videoBitrateKbps": 4500,
+          "keyframeIntervalSec": 2,
+          "codec": "H264",
+          "camera": "back_wide",
+          "orientation": "landscape",
+          "audioMode": "video_only",
+          "adaptiveBitrate": true,
+          "autoStart": true
+        }
+      ]
     }
-  ]
+  }
 }

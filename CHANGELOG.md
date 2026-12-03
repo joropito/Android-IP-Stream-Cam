@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v1.7.0 (versionCode 24)
+- **ID de dispositivo** (8 caracteres derivado de `ANDROID_ID`): visible en Ajustes del celular (tocar para copiar) y en el encabezado de la consola web.
+- **JSON remoto por dispositivo (`devices[id]`):** cada teléfono lee su propia sección (`cameraName`, `webPort`, `forceProfile`, `profiles`) con fallback a `devices.default`, y soporta `{id}` en la URL remota.
+- **Preview web OFF por defecto** al abrir la consola web para ahorrar CPU/ancho de banda.
+
 ## v1.6.5 (versionCode 23)
 - Corrige el crash (`CalledFromWrongThreadException`) al presionar **Transmitir** u otras acciones desde la consola web: todas las operaciones de `RemoteWebServer` (`handleAction` y `handleConfigSave`) ahora se ejecutan en el hilo principal (`runOnMainSync`), exactamente igual que desde la app Android.
 - Hace `updateState()` thread-safe en `SrtStreamingService` para despachar siempre a la UI en el hilo principal.
