@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v1.6.3 (versionCode 21)
+- El cambio de cámara/lente a demanda (desde la web o el celular) ahora se guarda directamente en el perfil activo, sincroniza el selector de cámara del formulario web y actualiza `currentConfig` en vivo sin desconectar SRT.
+- Al guardar en la web, si solo cambió la cámara mientras transmite, realiza el cambio en vivo sin cortar la conexión.
+
 ## v1.6.2 (versionCode 20)
 - Estabiliza el cambio de cámara/lente en vivo (desde el celular y desde la web): ejecuta `selectLens` en el hilo principal, resetea el recorte ePTZ al cambiar de sensor y aplica anti-banding + `requestKeyframe()` recién en `onCameraOpened()`.
 

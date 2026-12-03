@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.6.2",
+  "versionCode": 21,
+  "versionName": "1.6.3",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige el cambio de cámara/lente en vivo (tanto desde el celular como desde la web): ejecuta siempre en el hilo principal, resetea el recorte ePTZ y solicita keyframe tras onCameraOpened() sin cortar la transmisión."
+  "notes": "El cambio de cámara/lente a demanda (web o celular) ahora se guarda directamente en el perfil activo y sincroniza el selector del formulario web, evitando que al guardar otro parámetro vuelva a la cámara anterior; además evita desconectar SRT si solo cambió la cámara."
 }
