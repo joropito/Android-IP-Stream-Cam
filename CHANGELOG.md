@@ -1,5 +1,12 @@
 # Changelog (Últimos 10 releases)
 
+## v2.3.0 (versionCode 48)
+- **Reescritura de perfiles y JSON remoto:**
+  - **Perfil único de auto-conexión (`autoConnectProfile`):** reemplaza el flag `autoStart` por perfil por una única selección global (o ninguno) en la app, la web y el JSON remoto.
+  - **Control determinista por `configRevision` + `force` + `replaceProfiles`:** al iniciar la app solo aplica el JSON si `configRevision` subió respecto al último aplicado (o si `force: true`), evitando pisar cambios locales en cada reinicio. Al presionar **Recargar** o **⬇ Sync Config** se aplica siempre a demanda.
+  - **Sincronización selectiva desde la Matriz:** nuevo botón **⬇ Sync Config** en la barra superior con checkboxes para elegir exactamente qué cámaras actualizar.
+  - **Perfil `default` conservado:** `1080p`, `25 fps`, keyframe `1s`, `4500 kbps`, `back_wide`, `aac_96_mono`.
+
 ## v2.2.3 (versionCode 47)
 - **Video/Audio sin scroll:** mueve `ABR` a la misma fila de `Orient.` y `Audio`, y corrige el timing de `fitCfgModal()` tras mostrar el modal.
 

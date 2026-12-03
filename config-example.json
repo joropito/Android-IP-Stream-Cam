@@ -1,10 +1,15 @@
 {
+  "configRevision": 1,
   "force": false,
+  "replaceProfiles": false,
   "devices": {
     "default": {
+      "configRevision": 1,
       "force": false,
+      "replaceProfiles": false,
       "webPort": 2273,
-      "forceProfile": "default",
+      "activeProfile": "default",
+      "autoConnectProfile": "default",
       "profiles": [
         {
           "name": "default",
@@ -22,16 +27,18 @@
           "camera": "back_wide",
           "orientation": "landscape",
           "audioMode": "aac_96_mono",
-          "adaptiveBitrate": true,
-          "autoStart": true
+          "adaptiveBitrate": true
         }
       ]
     },
     "e9d2a314": {
+      "configRevision": 1,
       "force": false,
+      "replaceProfiles": false,
       "cameraName": "Cam-1",
       "webPort": 2273,
-      "forceProfile": "default",
+      "activeProfile": "default",
+      "autoConnectProfile": "default",
       "profiles": [
         {
           "name": "default",
@@ -49,16 +56,18 @@
           "camera": "front_main",
           "orientation": "landscape",
           "audioMode": "aac_96_mono",
-          "adaptiveBitrate": true,
-          "autoStart": true
+          "adaptiveBitrate": true
         }
       ]
     },
     "5aed36d2": {
+      "configRevision": 1,
       "force": false,
+      "replaceProfiles": false,
       "cameraName": "Cam-2",
       "webPort": 2273,
-      "forceProfile": "default",
+      "activeProfile": "default",
+      "autoConnectProfile": "default",
       "profiles": [
         {
           "name": "default",
@@ -76,8 +85,7 @@
           "camera": "front_main",
           "orientation": "landscape",
           "audioMode": "aac_96_mono",
-          "adaptiveBitrate": true,
-          "autoStart": true
+          "adaptiveBitrate": true
         }
       ]
     }

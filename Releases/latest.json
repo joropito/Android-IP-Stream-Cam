@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "2.2.3",
+  "versionCode": 48,
+  "versionName": "2.3.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Sube ABR a la misma fila de Orientación y Audio en Video/Audio y corrige el timing de fitCfgModal() para que el modal web nunca haga scroll vertical."
+  "notes": "Reescribe la lógica de perfiles y JSON remoto: perfil único autoConnectProfile, control determinista por configRevision + force + replaceProfiles (no pisa cambios locales al reiniciar) y botón Sync Config en la Matriz para elegir qué cámaras sincronizar."
 }
