@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v1.6.4 (versionCode 22)
+- Corrige el loop de reconexiones SRT: cada instancia de `SrtStream` queda asociada a un `engineGeneration` para descartar callbacks `onDisconnect()` obsoletos de motores anteriores.
+- Habilita `setForceRender(true, fps)` en OpenGL para seguir enviando frames al codificador durante el cambio de lente sin provocar desconexión SRT, y secuencia correctamente la apertura de lentes físicos en `onCameraOpened()`.
+- Agrega un log circular de los últimos 30 eventos (SRT y Camera2) accesible desde el botón **Log** con modal en la consola web.
+
 ## v1.6.3 (versionCode 21)
 - El cambio de cámara/lente a demanda (desde la web o el celular) ahora se guarda directamente en el perfil activo, sincroniza el selector de cámara del formulario web y actualiza `currentConfig` en vivo sin desconectar SRT.
 - Al guardar en la web, si solo cambió la cámara mientras transmite, realiza el cambio en vivo sin cortar la conexión.
