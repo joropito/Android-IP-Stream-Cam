@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v2.0.3 (versionCode 36)
+- **Configuración en 3 pestañas en el teléfono:** lleva el diseño web (`SRT`, `Video / Audio`, `Sistema`) al diálogo de Ajustes nativo de Android (`dialog_settings.xml` + `SettingsDialog`).
+- **Brillo restaurado ante acciones externas:** `MainActivity` restaura `BRIGHTNESS_OVERRIDE_NONE` en `onPause()` y al perder foco (`onWindowFocusChanged(false)`), evitando que el instalador de APK (ej. disparado desde la web) u otras apps queden con brillo mínimo.
+
 ## v2.0.2 (versionCode 35)
 - **Upgrade All en la Matriz web:** botón `⬆ Upgrade All` en la barra superior con modal de confirmación para actualizar **todas** las cámaras o **solo las distintas a la versión del host** (los beacons de discovery ahora incluyen `versionCode` y `versionName`).
 - **Nombre por defecto con modelo del teléfono:** `ConfigStore` usa el modelo corto del dispositivo (`Build.MODEL`) cuando no hay nombre personalizado.

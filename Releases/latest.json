@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.0.2",
+  "versionCode": 36,
+  "versionName": "2.0.3",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Agrega botón Upgrade All en la Matriz web (con modal para actualizar todas o solo las distintas a la versión del host), usa el modelo corto del teléfono (Build.MODEL) como nombre de cámara por defecto y pasa la Matriz a grilla 4x4 automáticamente cuando hay más de 6 cámaras."
+  "notes": "Lleva la interfaz de 3 pestañas (SRT, Video/Audio, Sistema) a la pantalla de Configuración del teléfono y restaura automáticamente el brillo del sistema al pausar o perder foco (por ej. al disparar un upgrade de APK desde la web)."
 }
