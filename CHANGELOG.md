@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.4.2 (versionCode 14)
+- Blinda los perfiles guardados: `saveActiveConfig()` ya nunca sobrescribe perfiles guardados; los perfiles solo se modifican explícitamente al pulsar «Guardar y aplicar», «+ Nuevo» o cuando coinciden por nombre en el JSON remoto.
+
 ## v1.4.1 (versionCode 13)
 - Corrige la reconexión automática tras una desconexión forzada: cada reintento reconstruye limpiamente el motor `SrtStream` (idéntico a pulsar Stop + Start) para garantizar reconexión inmediata.
 

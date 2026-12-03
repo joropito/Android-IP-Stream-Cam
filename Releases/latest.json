@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.4.1",
+  "versionCode": 14,
+  "versionName": "1.4.2",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige la reconexión automática tras una desconexión forzada reiniciando limpiamente el motor SRT en cada reintento (idéntico a Stop + Start)."
+  "notes": "Blinda los perfiles guardados: impide que startStreaming, boot o el inicio de la app sobrescriban perfiles locales; solo se modifican al pulsar «Guardar y aplicar», «+ Nuevo» o al coincidir por nombre en el JSON remoto."
 }
