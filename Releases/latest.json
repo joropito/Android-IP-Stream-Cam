@@ -1,0 +1,6 @@
+{
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
+  "notes": "Bloqueo automático al iniciar en modo auto-start; pantalla 100% negra al bloquear y deslizador de alto contraste al tocar (se oculta a los 5s)."
+}
