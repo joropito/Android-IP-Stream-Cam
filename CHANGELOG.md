@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v2.0.0 (versionCode 33)
+- **Fix crash `SocketException: Broken pipe`:** protege `handleClient()` en `RemoteWebServer` con `runCatching` para que cerrar o refrescar una pestaña del navegador nunca vuelva a cerrar la app.
+- **Log de motivo de cierre del OS:** registra al arrancar `ActivityManager.getHistoricalProcessExitReasons()` (Android 11+: `LOW_MEMORY`, `ANR`, `CRASH_NATIVE`, `EXCESSIVE_RESOURCES`, etc.) además de `onLowMemory()` y `onTaskRemoved()`.
+- **Nueva UI web broadcast:** panel manual **Color / CCU** (`🎨`) por cámara con sliders en vivo (Red, Green, Blue, Brillo, Contraste, Saturación y Exposición EV) y modal de **Configuración** rediseñado en 3 pestañas (`SRT`, `Video/Audio`, `Sistema`) + lentes compactos (`B1`, `BW`, `BT`, `F1`, `FW`).
+
 ## v1.9.0 (versionCode 32)
 - **Auto-Calibración de Color en la Matriz web (`🎨 Calibrar`):** permite elegir la cámara patrón (referencia), seleccionar o deseleccionar qué cámaras calibrar y ajustar automáticamente su balance RGB, brillo y contraste en vivo mediante filtros GPU OpenGL (`RGBSaturationFilterRender`, `BrightnessFilterRender`, `ContrastFilterRender`) con botón de reset.
 
