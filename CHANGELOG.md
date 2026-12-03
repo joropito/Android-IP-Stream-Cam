@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.1.3 (versionCode 41)
+- **Indicador de upgrade en cada bloque:** si una cámara tiene una versión menor a otra de la LAN, su título en la Matriz muestra la versión en naranja con `⬆` (y al hacer clic permite actualizar esa cámara directo).
+
 ## v2.1.2 (versionCode 40)
 - **Barra de navegación oculta:** re-aplica modo inmersivo (`enableImmersiveFullscreen()`) en `onResume()` y al desbloquear la pantalla (`setScreenLock`) para que los botones de navegación de Android no queden tapando los controles.
 

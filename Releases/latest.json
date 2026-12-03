@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "2.1.2",
+  "versionCode": 41,
+  "versionName": "2.1.3",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Re-oculta automáticamente la barra de navegación de Android al volver a la app (onResume) y al desbloquear la pantalla para que nunca tape los controles inferiores."
+  "notes": "Indica directamente en el título de cada bloque de la Matriz web (en naranja con ⬆ y clic para actualizar) cuando esa cámara tiene una versión menor a otra cámara de la LAN."
 }
