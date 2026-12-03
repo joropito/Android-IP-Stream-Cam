@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "2.0.3",
+  "versionCode": 37,
+  "versionName": "2.0.4",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Lleva la interfaz de 3 pestañas (SRT, Video/Audio, Sistema) a la pantalla de Configuración del teléfono y restaura automáticamente el brillo del sistema al pausar o perder foco (por ej. al disparar un upgrade de APK desde la web)."
+  "notes": "Agrega botón Reset todas en el modal de Auto-Calibración (incluyendo la cámara patrón) y muestra la versión junto al ID en el título de cada cámara en la web."
 }

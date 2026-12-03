@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v2.0.4 (versionCode 37)
+- **Calibración `Reset todas`:** agrega botón para resetear el color de todas las cámaras de la Matriz (incluida la cámara patrón).
+- **Versión en el título de cada cámara:** muestra la versión (`vX.Y.Z`) junto al ID en el encabezado de cada tarjeta de la Matriz web.
+
 ## v2.0.3 (versionCode 36)
 - **Configuración en 3 pestañas en el teléfono:** lleva el diseño web (`SRT`, `Video / Audio`, `Sistema`) al diálogo de Ajustes nativo de Android (`dialog_settings.xml` + `SettingsDialog`).
 - **Brillo restaurado ante acciones externas:** `MainActivity` restaura `BRIGHTNESS_OVERRIDE_NONE` en `onPause()` y al perder foco (`onWindowFocusChanged(false)`), evitando que el instalador de APK (ej. disparado desde la web) u otras apps queden con brillo mínimo.
