@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.3.2 (versionCode 50)
+- **Estadísticas en vivo sobre el preview:** nueva línea superior translúcida dentro del recuadro de preview de cada cámara (`resolución/fps/codec • bitrate • RTT • Loss • temperatura • tiempo`), visible incluso con el preview en `Off` y con contraste automático más marcado cuando hay imagen detrás.
+
 ## v2.3.1 (versionCode 49)
 - **Fix auto-calibración de color (sobreexposición):** separa la ganancia RGB (ahora normalizada por luminancia para corregir solo balance de blancos) del ajuste suave de brillo (`±0.15`) y contraste (`0.85–1.18`), e ignora píxeles quemados (`>240`) o negros puros (`<15`) al muestrear la imagen.
 

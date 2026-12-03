@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "2.3.1",
+  "versionCode": 50,
+  "versionName": "2.3.2",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige la sobreexposición en la auto-calibración de color: separa balance de blancos (RGB normalizado por luminancia) del ajuste suave de brillo/contraste e ignora píxeles quemados o negros puros."
+  "notes": "Agrega barra superior translúcida de estadísticas en vivo sobre el preview de cada cámara en la Matriz (resolución/fps/codec, bitrate, RTT, pérdida de paquetes, temperatura y tiempo), con contraste adaptable según si hay imagen activa o no."
 }
