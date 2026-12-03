@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.0.0",
+  "versionCode": 34,
+  "versionName": "2.0.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige el crash SocketException: Broken pipe del servidor web, registra el motivo real de cierre del OS (Android 11+ LOW_MEMORY/ANR/CRASH_NATIVE) en el log persistente, agrega panel manual Color/CCU (RGB, Brillo, Contraste, Saturación, EV) por cámara y rediseña el modal de Configuración en 3 pestañas (SRT, Video/Audio, Sistema)."
+  "notes": "No intenta conectar SRT si el teléfono no tiene IP local asignada (muestra estado ERROR en rojo), los modales web ya no se cierran al arrastrar selección de texto fuera del borde, agrega Enter para guardar y Escape para cerrar, y mejora el Log para seleccionar/copiar sin perder selección (+ botón Copiar)."
 }
