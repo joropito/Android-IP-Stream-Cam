@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.3.2 (versionCode 7)
+- Corrige la selección de cámara/lente cuando se cambia desde Ajustes con la transmisión y la vista previa detenidas (aplica el lente configurado justo al iniciar `startStream` / `startPreview`).
+
 ## v1.3.1 (versionCode 6)
 - Al presionar «Guardar y aplicar» en Ajustes, inicia o reconecta la transmisión SRT automáticamente siempre (aunque estuviera detenida o sin cambios).
 
