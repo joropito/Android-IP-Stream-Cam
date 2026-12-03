@@ -1,7 +1,7 @@
 {
   "version": 1,
   "defaultProfile": "default",
-  "forceProfile": "ggggv",
+  "forceProfile": "",
   "profiles": [
     {
       "name": "default",
