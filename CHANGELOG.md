@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.3.1 (versionCode 6)
+- Al presionar «Guardar y aplicar» en Ajustes, inicia o reconecta la transmisión SRT automáticamente siempre (aunque estuviera detenida o sin cambios).
+
 ## v1.3.0 (versionCode 5)
 - Siempre se trabaja sobre un perfil activo (`default` protegido contra borrado); se reemplazó «Guardar perfil» por «+ Nuevo» y «Guardar y aplicar» guarda directo en el perfil activo.
 - Reconexión automática al aplicar una nueva configuración en vivo.
