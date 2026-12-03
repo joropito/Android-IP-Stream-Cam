@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "2.1.0",
+  "versionCode": 39,
+  "versionName": "2.1.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Agrega checklist guiado al iniciar la app: verifica Cámara/Micrófono/Notificaciones, permiso para instalar actualizaciones APK, Mostrar sobre otras apps, Batería sin restricciones y Play Protect desactivado, con acceso directo a cada ajuste de Android."
+  "notes": "En la barra superior de la Matriz web, resalta en amarillo-anaranjado las cámaras con versión distinta a la del host y muestra un aviso '⚠ Host desactualizado' en el header si el host actual tiene una versión menor a alguna cámara descubierta."
 }

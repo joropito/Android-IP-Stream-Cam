@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.1.1 (versionCode 39)
+- **Indicadores de versión en la Matriz web:** usando `versionCode` y `versionName` del paquete de descubrimiento, resalta en amarillo-anaranjado las cámaras con versión distinta a la del host y enciende el indicador `⚠ Host desactualizado` en el header si el host es menor a alguna otra cámara.
+
 ## v2.1.0 (versionCode 38)
 - **Checklist guiado al iniciar:** verifica automáticamente antes de comenzar todos los requisitos (Cámara/Micrófono/Notificaciones, permiso para instalar actualizaciones APK de esta firma, Mostrar sobre otras apps, Batería sin restricciones y Play Protect desactivado) y guía con accesos directos a cada ajuste faltante.
 
