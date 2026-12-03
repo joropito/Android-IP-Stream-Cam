@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.7.1",
+  "versionCode": 26,
+  "versionName": "1.7.2",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Log persistente en disco de los últimos 50 eventos (sobrevive reinicios y cierres) con captura automática de crashes (excepción, mensaje y archivo/línea) visible en el modal Log de la web."
+  "notes": "RemoteConfigFetcher ahora evita el caché de CDN de raw.githubusercontent.com resolviendo el último commit SHA vía api.github.com, para que Recargar tome los cambios del JSON al instante."
 }

@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.7.2 (versionCode 26)
+- **JSON remoto sin caché de CDN:** `RemoteConfigFetcher` resuelve el último commit SHA en `api.github.com` cuando la URL apunta a `raw.githubusercontent.com`, evitando el retraso de 2–5 min del caché de Fastly al presionar **Recargar**.
+
 ## v1.7.1 (versionCode 25)
 - **Log persistente (últimos 50 eventos):** guardado en `event_log.txt` para sobrevivir cierres o reinicios de la app, visible desde el botón **Log** en la web.
 - **Registro automático de crashes:** `UncaughtExceptionHandler` guarda el motivo del crash (hilo, excepción, mensaje y archivo/línea) antes de cerrarse la app.
