@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.7.3",
+  "versionCode": 28,
+  "versionName": "1.8.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Bloquea la orientación del stream (autoHandleOrientation = false) para que la imagen no gire al enviar la app a segundo plano y rotar el teléfono."
+  "notes": "Nueva interfaz web unificada tipo Matriz (iframes ordenados siempre igual por Device ID con controles rápidos y modales de Config y Log), pantalla principal con IP propia + Device ID, y rotación automática de 180° (sin giros de 90°) para evitar imagen de cabeza."
 }

@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v1.8.0 (versionCode 28)
+- **Interfaz web unificada tipo Matriz (`/` + `/card`):** entrar a cualquier cámara muestra la matriz de todas las cámaras descubiertas en la LAN mediante iframes ordenados siempre igual por `deviceId` ascendente, con controles rápidos en cada recuadro y la configuración general/perfiles en un modal (`⚙ Config`).
+- **Pantalla principal:** muestra siempre el `ID` de dispositivo y la IP/puerto web local (`http://<IP>:<puerto>`).
+- **Corrección de 180° (sin giros de 90°):** mantiene fija la orientación horizontal/vertical del perfil pero corrige automáticamente 180° si el teléfono se monta de cabeza.
+
 ## v1.7.3 (versionCode 27)
 - **Orientación bloqueada en segundo plano:** desactiva `autoHandleOrientation` en `SrtStream` para respetar siempre la orientación fija del perfil (`landscape`/`portrait`) aunque la app esté en segundo plano y se gire el teléfono.
 
