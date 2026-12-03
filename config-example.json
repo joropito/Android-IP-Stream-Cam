@@ -1,24 +1,24 @@
 {
   "devices": {
-    "default": {
-      "cameraName": "SRT-Cam",
+    "e9d2a314": {
+      "cameraName": "Cam-1",
       "webPort": 2273,
       "forceProfile": "default",
       "profiles": [
         {
           "name": "default",
-          "host": "192.168.1.10",
+          "host": "192.168.11.16",
           "port": 9000,
           "latencyMs": 120,
           "streamId": "",
           "passphrase": "",
           "keyLengthBits": 128,
           "resolution": "1080p",
-          "fps": 30,
+          "fps": 50,
           "videoBitrateKbps": 4500,
           "keyframeIntervalSec": 2,
           "codec": "H264",
-          "camera": "back_main",
+          "camera": "front_main",
           "orientation": "landscape",
           "audioMode": "aac_96_mono",
           "adaptiveBitrate": true,
@@ -26,27 +26,27 @@
         }
       ]
     },
-    "a1b2c3d4": {
-      "cameraName": "Cam-1-Escenario",
+    "5aed36d2": {
+      "cameraName": "Cam-2",
       "webPort": 2273,
-      "forceProfile": "cam1",
+      "forceProfile": "default",
       "profiles": [
         {
-          "name": "cam1",
-          "host": "192.168.1.10",
+          "name": "default",
+          "host": "192.168.11.16",
           "port": 9001,
           "latencyMs": 120,
           "streamId": "",
           "passphrase": "",
           "keyLengthBits": 128,
           "resolution": "1080p",
-          "fps": 30,
+          "fps": 50,
           "videoBitrateKbps": 4500,
           "keyframeIntervalSec": 2,
           "codec": "H264",
-          "camera": "back_wide",
+          "camera": "front_main",
           "orientation": "landscape",
-          "audioMode": "video_only",
+          "audioMode": "aac_96_mono",
           "adaptiveBitrate": true,
           "autoStart": true
         }
