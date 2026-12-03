@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "2.2.2",
+  "versionCode": 47,
+  "versionName": "2.2.3",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Compacta la pestaña Video/Audio del modal web en 3 filas con textos cortos y mejora el indicador de batería con color, flecha (↑ cargando / ↓ descargando) e ícono de energizado (🔌)."
+  "notes": "Sube ABR a la misma fila de Orientación y Audio en Video/Audio y corrige el timing de fitCfgModal() para que el modal web nunca haga scroll vertical."
 }

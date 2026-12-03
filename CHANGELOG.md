@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.2.3 (versionCode 47)
+- **Video/Audio sin scroll:** mueve `ABR` a la misma fila de `Orient.` y `Audio`, y corrige el timing de `fitCfgModal()` tras mostrar el modal.
+
 ## v2.2.2 (versionCode 46)
 - **Pestaña Video/Audio compacta:** reorganizada en 3 filas con etiquetas y opciones cortas para reducir la altura del modal web.
 - **Indicador de batería enriquecido:** muestra color y estado en tiempo real (`🔌↑` verde si está energizado y cargando, `🔌` teal si está energizado/completo, `↓` ámbar o rojo si está descargando sin cable).
