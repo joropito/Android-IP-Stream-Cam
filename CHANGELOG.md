@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.3.3 (versionCode 8)
+- Auto-updater más confiable: evita caché de GitHub Raw (`?t=...`), usa nombre de archivo único con `sync()` a disco y valida el tamaño del APK antes de abrir el instalador de Android.
+
 ## v1.3.2 (versionCode 7)
 - Corrige la selección de cámara/lente cuando se cambia desde Ajustes con la transmisión y la vista previa detenidas (aplica el lente configurado justo al iniciar `startStream` / `startPreview`).
 
