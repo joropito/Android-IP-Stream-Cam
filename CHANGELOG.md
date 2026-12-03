@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.8.3 (versionCode 31)
+- **Corrección de imagen de cabeza al iniciar (ej. OnePlus):** aplica `setStreamRotation(if (isUpsideDown) 180 else 0)` en `onCameraOpened()` (después de `prepareVideo()`) para que `prepareVideo()` no sobrescriba la rotación de 180° cuando el teléfono ya está montado invertido.
+
 ## v1.8.2 (versionCode 30)
 - **Matriz web ultra-compacta:** ancho máximo de cada bloque fijado en 1/3 de pantalla (3 columnas en escritorio, 2 en tablet, 1 en móvil).
 - **Tarjetas en 1 línea:** header compacto en 1 línea y barra de acciones rápidas en 1 sola línea con íconos (`▶/■`, `🔊/🔇`, `⚡`, `AE`, `AWB`, `IDR`, lentes abreviados `📷1/📷W/📷T/🤳1/🤳W`, `⚙`, `📋`).

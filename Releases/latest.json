@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.8.2",
+  "versionCode": 31,
+  "versionName": "1.8.3",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Matriz web ultra-compacta: ancho máximo 1/3 de pantalla (3 columnas en escritorio), header y acciones rápidas en 1 sola línea con íconos (▶/■, 🔊/🔇, ⚡, lentes 📷1/📷W/📷T/🤳1, ⚙, 📋) y selector único de Preview FPS (Off, 1, 5, 10 fps) con caché de snapshot a 85ms."
+  "notes": "Corrige la imagen transmitida al revés cuando el teléfono (ej. OnePlus) ya arranca montado a 180°: aplica setStreamRotation(180/0) después de prepareVideo() y en cada onCameraOpened()."
 }
