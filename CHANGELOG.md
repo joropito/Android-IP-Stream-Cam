@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.3.3 (versionCode 51)
+- **Compatibilidad con Android 9 (API 28):** baja `minSdk` de 29 a 28 manteniendo `targetSdk = 35` y todas las optimizaciones de Android 10+.
+
 ## v2.3.2 (versionCode 50)
 - **Estadísticas en vivo sobre el preview:** nueva línea superior translúcida dentro del recuadro de preview de cada cámara (`resolución/fps/codec • bitrate • RTT • Loss • temperatura • tiempo`), visible incluso con el preview en `Off` y con contraste automático más marcado cuando hay imagen detrás.
 

@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "2.3.2",
+  "versionCode": 51,
+  "versionName": "2.3.3",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Agrega barra superior translúcida de estadísticas en vivo sobre el preview de cada cámara en la Matriz (resolución/fps/codec, bitrate, RTT, pérdida de paquetes, temperatura y tiempo), con contraste adaptable según si hay imagen activa o no."
+  "notes": "Agrega compatibilidad con Android 9 (API 28) manteniendo targetSdk 35 y el mismo comportamiento en Android 10+."
 }
