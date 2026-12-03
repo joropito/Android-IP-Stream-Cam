@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v1.8.2 (versionCode 30)
+- **Matriz web ultra-compacta:** ancho máximo de cada bloque fijado en 1/3 de pantalla (3 columnas en escritorio, 2 en tablet, 1 en móvil).
+- **Tarjetas en 1 línea:** header compacto en 1 línea y barra de acciones rápidas en 1 sola línea con íconos (`▶/■`, `🔊/🔇`, `⚡`, `AE`, `AWB`, `IDR`, lentes abreviados `📷1/📷W/📷T/🤳1/🤳W`, `⚙`, `📋`).
+- **Selector único de Preview FPS:** `Off`, `1`, `5` y `10 fps` (con caché de snapshot reducido a `85 ms`).
+
 ## v1.8.1 (versionCode 29)
 - **Matriz web responsive y auto-altura:** los iframes ajustan automáticamente su altura mediante `ResizeObserver` + `postMessage` para no recortar controles y se apilan en pantallas angostas (`minmax(min(100%, 400px), 1fr)`).
 - **Selector de FPS de preview:** desplegable en cada cámara para elegir `0.3`, `0.6` o `1.0 fps`.
