@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v2.2.2 (versionCode 46)
+- **Pestaña Video/Audio compacta:** reorganizada en 3 filas con etiquetas y opciones cortas para reducir la altura del modal web.
+- **Indicador de batería enriquecido:** muestra color y estado en tiempo real (`🔌↑` verde si está energizado y cargando, `🔌` teal si está energizado/completo, `↓` ámbar o rojo si está descargando sin cable).
+
 ## v2.2.1 (versionCode 45)
 - **Modal de config web auto-escalable:** `fitCfgModal()` escala el modal automáticamente para que entre sin scroll vertical incluso en bloques angostos (5–6 columnas).
 - **Deslizador de desbloqueo más cómodo:** área táctil ampliada a `64dp` en `activity_main.xml`.
