@@ -1,0 +1,29 @@
+# Changelog (Últimos 10 releases)
+
+## v1.3.0 (versionCode 5)
+- Siempre se trabaja sobre un perfil activo (`default` protegido contra borrado); se reemplazó «Guardar perfil» por «+ Nuevo» y «Guardar y aplicar» guarda directo en el perfil activo.
+- Reconexión automática al aplicar una nueva configuración en vivo.
+- Resoluciones filtradas según soporte real de Camera2 del dispositivo con fallback automático a la inmediata inferior compatible (guardado en el perfil).
+- Códec recomendado automáticamente según hardware detectado (`H.264` / `H.265`).
+- Popup selector de cámara/lente más ancho y con etiquetas cortas sin overflow.
+- URL de perfiles remotos por defecto apuntando a `config-example.json` en el repo público.
+
+## v1.2.1 (versionCode 4)
+- Bloqueo automático de pantalla al iniciar transmisión en modo `autoStart`.
+- Pantalla bloqueada 100% negra (OLED apagado); al tocar muestra el estado y deslizador de alto contraste por 5 segundos.
+- Auto-update apuntando al repositorio público `joropito/Android-IP-Stream-Cam`.
+
+## v1.2.0 (versionCode 3)
+- Auto-inicio al encender el teléfono en primer plano tipo kiosk (`BootReceiver`) con solicitud de todos los permisos necesarios.
+- Sincronización de perfiles remotos por URL antes de conectar (sobrescribe por nombre, agrega nuevos, conserva locales) con opción `autoStart` por perfil.
+- FPS anti-flicker 50 Hz (PAL 25/50) y 60 Hz (NTSC 30/60) con `CONTROL_AE_ANTIBANDING_MODE` por hardware.
+- Tokens de cámara independientes del modelo (`back_main`, `back_wide`, `back_tele`, `front_main`, `front_wide`).
+- Keyframe (GOP) configurable (`1s–5s`) + `requestKeyframe()` automático al conectar y cambiar de lente.
+- UI OLED de bajo consumo (vista previa apagada por defecto + auto-apagado tras 5 min) y bloqueo con deslizador.
+
+## v1.1.0 (versionCode 2)
+- Auto-update integrado desde GitHub (`Releases/latest.json` + `Releases/SrtCam-latest.apk`).
+- Selector de lente gran angular (Wide), perfiles precreados `default` y `test`, `TimestampMode.CLOCK` y modo Solo video corregido.
+
+## v1.0.0 (versionCode 1)
+- Primera versión liviana Android 10+ con RootEncoder (`SrtStream`), Camera2 + MediaCodec por hardware, perfil H.264 Baseline de baja latencia, Foreground Service y controles en vivo.

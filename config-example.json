@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "defaultProfile": "default",
+  "profiles": [
+    {
+      "name": "default",
+      "host": "192.168.68.21",
+      "port": 9000,
+      "latencyMs": 20,
+      "streamId": "",
+      "passphrase": "",
+      "keyLengthBits": 128,
+      "resolution": "1080p",
+      "fps": 60,
+      "videoBitrateKbps": 4500,
+      "keyframeIntervalSec": 1,
+      "codec": "H264",
+      "orientation": "landscape",
+      "camera": "back_main",
+      "adaptiveBitrate": true,
+      "autoStart": true,
+      "audioMode": "aac_96_mono"
+    },
+    {
+      "name": "test",
+      "host": "192.168.11.16",
+      "port": 9000,
+      "latencyMs": 20,
+      "resolution": "1080p",
+      "fps": 60,
+      "videoBitrateKbps": 4500,
+      "keyframeIntervalSec": 1,
+      "codec": "H264",
+      "orientation": "landscape",
+      "camera": "back_wide",
+      "adaptiveBitrate": true,
+      "autoStart": false,
+      "audioMode": "video_only"
+    }
+  ]
+}
