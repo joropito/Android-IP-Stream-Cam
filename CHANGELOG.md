@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v2.1.4 (versionCode 42)
+- **Espera de 5 segundos antes de apagar pantalla:** al iniciar, bloquear o volver a primer plano (`onResume`), la pantalla espera al menos 5 segundos con brillo legible antes de atenuarse a modo OLED.
+- **Chequeos iniciales automáticos paso a paso:** elimina el popup complejo; si falta algún permiso o ajuste, abre directamente el ajuste correspondiente y al volver continúa automáticamente con el siguiente pendiente.
+- **Matriz adaptativa 3x2 / 4x2 / 5x2 / 6x2:** ajusta automáticamente a 3 columnas (1–6 cámaras), 4 (7–8), 5 (9–10) o 6 columnas (11+).
+
 ## v2.1.3 (versionCode 41)
 - **Indicador de upgrade en cada bloque:** si una cámara tiene una versión menor a otra de la LAN, su título en la Matriz muestra la versión en naranja con `⬆` (y al hacer clic permite actualizar esa cámara directo).
 
