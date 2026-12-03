@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.1.2 (versionCode 40)
+- **Barra de navegación oculta:** re-aplica modo inmersivo (`enableImmersiveFullscreen()`) en `onResume()` y al desbloquear la pantalla (`setScreenLock`) para que los botones de navegación de Android no queden tapando los controles.
+
 ## v2.1.1 (versionCode 39)
 - **Indicadores de versión en la Matriz web:** usando `versionCode` y `versionName` del paquete de descubrimiento, resalta en amarillo-anaranjado las cámaras con versión distinta a la del host y enciende el indicador `⚠ Host desactualizado` en el header si el host es menor a alguna otra cámara.
 
