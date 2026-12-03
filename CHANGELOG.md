@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v1.7.1 (versionCode 25)
+- **Log persistente (últimos 50 eventos):** guardado en `event_log.txt` para sobrevivir cierres o reinicios de la app, visible desde el botón **Log** en la web.
+- **Registro automático de crashes:** `UncaughtExceptionHandler` guarda el motivo del crash (hilo, excepción, mensaje y archivo/línea) antes de cerrarse la app.
+
 ## v1.7.0 (versionCode 24)
 - **ID de dispositivo** (8 caracteres derivado de `ANDROID_ID`): visible en Ajustes del celular (tocar para copiar) y en el encabezado de la consola web.
 - **JSON remoto por dispositivo (`devices[id]`):** cada teléfono lee su propia sección (`cameraName`, `webPort`, `forceProfile`, `profiles`) con fallback a `devices.default`, y soporta `{id}` en la URL remota.

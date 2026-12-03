@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.7.0",
+  "versionCode": 25,
+  "versionName": "1.7.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Agrega ID de dispositivo (8 caracteres, visible y copiable en Ajustes y en la web) con resolución de JSON remoto por sección devices[id] (y soporte {id} en URL), y deja el preview web desactivado por defecto."
+  "notes": "Log persistente en disco de los últimos 50 eventos (sobrevive reinicios y cierres) con captura automática de crashes (excepción, mensaje y archivo/línea) visible en el modal Log de la web."
 }
