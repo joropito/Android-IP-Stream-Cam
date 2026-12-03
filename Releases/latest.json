@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "2.0.1",
+  "versionCode": 35,
+  "versionName": "2.0.2",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "No intenta conectar SRT si el teléfono no tiene IP local asignada (muestra estado ERROR en rojo), los modales web ya no se cierran al arrastrar selección de texto fuera del borde, agrega Enter para guardar y Escape para cerrar, y mejora el Log para seleccionar/copiar sin perder selección (+ botón Copiar)."
+  "notes": "Agrega botón Upgrade All en la Matriz web (con modal para actualizar todas o solo las distintas a la versión del host), usa el modelo corto del teléfono (Build.MODEL) como nombre de cámara por defecto y pasa la Matriz a grilla 4x4 automáticamente cuando hay más de 6 cámaras."
 }

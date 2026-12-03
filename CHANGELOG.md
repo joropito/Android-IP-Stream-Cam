@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v2.0.2 (versionCode 35)
+- **Upgrade All en la Matriz web:** botón `⬆ Upgrade All` en la barra superior con modal de confirmación para actualizar **todas** las cámaras o **solo las distintas a la versión del host** (los beacons de discovery ahora incluyen `versionCode` y `versionName`).
+- **Nombre por defecto con modelo del teléfono:** `ConfigStore` usa el modelo corto del dispositivo (`Build.MODEL`) cuando no hay nombre personalizado.
+- **Grilla 4x4 automática:** si hay más de 6 cámaras en la Matriz, cambia automáticamente a 4 columnas para aprovechar mejor la pantalla.
+
 ## v2.0.1 (versionCode 34)
 - **Control de IP local antes de conectar:** si el teléfono no tiene IP asignada (`0.0.0.0`), no intenta abrir SRT y muestra estado en rojo (`ERROR: Sin IP de red local asignada`).
 - **UX de modales web:** `Enter` guarda en Configuración, `Escape` cierra cualquier modal, arrastrar selección de texto fuera del modal ya no lo cierra, y el modal de **Log** preserva la selección al refrescar + agrega botón **Copiar**.
