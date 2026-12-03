@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.4.0",
+  "versionCode": 13,
+  "versionName": "1.4.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Botón de transmisión claro (Verde ▶ Play / Rojo ■ Stop) y reintentos automáticos inteligentes (1-2-3-4-5s ante puerto no disponible y 1-2-3s ante desconexión, reiniciando contador al reconectar)."
+  "notes": "Corrige la reconexión automática tras una desconexión forzada reiniciando limpiamente el motor SRT en cada reintento (idéntico a Stop + Start)."
 }

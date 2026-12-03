@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.4.1 (versionCode 13)
+- Corrige la reconexión automática tras una desconexión forzada: cada reintento reconstruye limpiamente el motor `SrtStream` (idéntico a pulsar Stop + Start) para garantizar reconexión inmediata.
+
 ## v1.4.0 (versionCode 12)
 - Botón de transmisión rediseñado para mayor claridad: **Verde ▶ (Play)** para iniciar y **Rojo ■ (Stop)** para detener.
 - Reintentos automáticos inteligentes mientras esté en modo transmitir: backoff incremental `1s → 2s → 3s → 4s → 5s` ante error de conexión/puerto no disponible y `1s → 2s → 3s` ante desconexión, reiniciando el contador a `1s` tras reconectar.
