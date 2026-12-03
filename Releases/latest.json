@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.4.2",
+  "versionCode": 15,
+  "versionName": "1.4.3",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Blinda los perfiles guardados: impide que startStreaming, boot o el inicio de la app sobrescriban perfiles locales; solo se modifican al pulsar «Guardar y aplicar», «+ Nuevo» o al coincidir por nombre en el JSON remoto."
+  "notes": "Corrige el bug de audio mudo/tic-tic-tic: desactiva AEC/NS problemáticos, usa 48 kHz nativo y desmutea el micrófono al volver de un perfil Solo video."
 }

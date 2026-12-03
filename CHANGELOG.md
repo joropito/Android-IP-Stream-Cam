@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.4.3 (versionCode 15)
+- Corrige el problema de audio mudo / repiqueteo (`tic tic tic`): desmutea correctamente el micrófono al pasar de un perfil «Solo video» a uno con audio, desactiva AEC/NoiseSuppressor conflictivos y usa `48 kHz` nativo de Android/broadcast.
+
 ## v1.4.2 (versionCode 14)
 - Blinda los perfiles guardados: `saveActiveConfig()` ya nunca sobrescribe perfiles guardados; los perfiles solo se modifican explícitamente al pulsar «Guardar y aplicar», «+ Nuevo» o cuando coinciden por nombre en el JSON remoto.
 
