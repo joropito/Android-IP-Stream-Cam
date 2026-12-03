@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.3.6 (versionCode 11)
+- Migra automáticamente la URL remota anterior (`fdo.glamsi.com/srt`) hacia `https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/config-example.json`.
+
 ## v1.3.5 (versionCode 10)
 - Recuerda siempre el último perfil usado al abrir la app, tras actualizar el APK o al sincronizar el JSON remoto.
 - Agrega el parámetro opcional `"forceProfile"` en el JSON remoto para forzar el cambio a un perfil específico al descargarlo.
