@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.4.4 (versionCode 16)
+- Corrige el repiqueteo (`tic tic tic`) del audio en OBS Studio cambiando `TimestampMode` a `BUFFER` (timestamps exactos de `MediaCodec` sin jitter de reloj de pared en MPEG-TS).
+
 ## v1.4.3 (versionCode 15)
 - Corrige el problema de audio mudo / repiqueteo (`tic tic tic`): desmutea correctamente el micrófono al pasar de un perfil «Solo video» a uno con audio, desactiva AEC/NoiseSuppressor conflictivos y usa `48 kHz` nativo de Android/broadcast.
 

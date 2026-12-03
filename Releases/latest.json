@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.4.3",
+  "versionCode": 16,
+  "versionName": "1.4.4",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige el bug de audio mudo/tic-tic-tic: desactiva AEC/NS problemáticos, usa 48 kHz nativo y desmutea el micrófono al volver de un perfil Solo video."
+  "notes": "Corrige el repiqueteo (tic-tic-tic) del audio en OBS cambiando TimestampMode de CLOCK a BUFFER para entregar timestamps exactos de muestra (PTS) en MPEG-TS."
 }
