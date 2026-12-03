@@ -1,5 +1,10 @@
 # Changelog (Últimos 10 releases)
 
+## v1.8.1 (versionCode 29)
+- **Matriz web responsive y auto-altura:** los iframes ajustan automáticamente su altura mediante `ResizeObserver` + `postMessage` para no recortar controles y se apilan en pantallas angostas (`minmax(min(100%, 400px), 1fr)`).
+- **Selector de FPS de preview:** desplegable en cada cámara para elegir `0.3`, `0.6` o `1.0 fps`.
+- **Cambio de host en la barra superior:** links directos al index (`/`) de cada cámara descubierta.
+
 ## v1.8.0 (versionCode 28)
 - **Interfaz web unificada tipo Matriz (`/` + `/card`):** entrar a cualquier cámara muestra la matriz de todas las cámaras descubiertas en la LAN mediante iframes ordenados siempre igual por `deviceId` ascendente, con controles rápidos en cada recuadro y la configuración general/perfiles en un modal (`⚙ Config`).
 - **Pantalla principal:** muestra siempre el `ID` de dispositivo y la IP/puerto web local (`http://<IP>:<puerto>`).

@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.8.0",
+  "versionCode": 29,
+  "versionName": "1.8.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Nueva interfaz web unificada tipo Matriz (iframes ordenados siempre igual por Device ID con controles rápidos y modales de Config y Log), pantalla principal con IP propia + Device ID, y rotación automática de 180° (sin giros de 90°) para evitar imagen de cabeza."
+  "notes": "Mejora la Matriz web: iframes con altura automática por ResizeObserver y ajuste responsive en pantallas chicas, desplegable de FPS del preview (0.3, 0.6 y 1.0 fps) y links en la barra superior para cambiar de host."
 }
