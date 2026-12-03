@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.8.3",
+  "versionCode": 32,
+  "versionName": "1.9.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige la imagen transmitida al revés cuando el teléfono (ej. OnePlus) ya arranca montado a 180°: aplica setStreamRotation(180/0) después de prepareVideo() y en cada onCameraOpened()."
+  "notes": "Agrega herramienta de Auto-Calibración de Color (🎨 Calibrar) en la Matriz web: elegís la cámara patrón, marcás qué cámaras ajustar y calibra automáticamente balance RGB, brillo y contraste por GPU (OpenGL) en vivo."
 }

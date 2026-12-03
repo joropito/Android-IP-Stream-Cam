@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.9.0 (versionCode 32)
+- **Auto-Calibración de Color en la Matriz web (`🎨 Calibrar`):** permite elegir la cámara patrón (referencia), seleccionar o deseleccionar qué cámaras calibrar y ajustar automáticamente su balance RGB, brillo y contraste en vivo mediante filtros GPU OpenGL (`RGBSaturationFilterRender`, `BrightnessFilterRender`, `ContrastFilterRender`) con botón de reset.
+
 ## v1.8.3 (versionCode 31)
 - **Corrección de imagen de cabeza al iniciar (ej. OnePlus):** aplica `setStreamRotation(if (isUpsideDown) 180 else 0)` en `onCameraOpened()` (después de `prepareVideo()`) para que `prepareVideo()` no sobrescriba la rotación de 180° cuando el teléfono ya está montado invertido.
 
