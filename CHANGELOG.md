@@ -1,5 +1,12 @@
 # Changelog (Últimos 10 releases)
 
+## v1.5.0 (versionCode 17)
+- Consola Web remota embebida en el teléfono (puerto configurable, default `2273`, accesible en `http://<IP>:2273` incluso con pantalla apagada/bloqueada).
+- Miniatura en vivo a 1 fps bajo demanda (0% CPU cuando no hay navegador abierto) con **ePTZ visual** (zoom digital + arrastrar para mover el centro del zoom + botón Centrar 1x).
+- Acciones remotas sin desconectar: Play/Stop, Mute, Flash, cambio de lente, AE Lock, AWB Lock, forzar IDR, recargar JSON remoto y auto-update de APK.
+- Telemetría remota en vivo: estado, bitrate, RTT, paquetes perdidos, batería (%) y temperatura (°C).
+- Nombre de cámara configurable desde el celular y desde la web (se muestra en el título de la pestaña).
+
 ## v1.4.4 (versionCode 16)
 - Corrige el repiqueteo (`tic tic tic`) del audio en OBS Studio cambiando `TimestampMode` a `BUFFER` (timestamps exactos de `MediaCodec` sin jitter de reloj de pared en MPEG-TS).
 

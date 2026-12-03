@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.4.4",
+  "versionCode": 17,
+  "versionName": "1.5.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige el repiqueteo (tic-tic-tic) del audio en OBS cambiando TimestampMode de CLOCK a BUFFER para entregar timestamps exactos de muestra (PTS) en MPEG-TS."
+  "notes": "Consola Web remota embebida (puerto configurable, default 2273): control en vivo sin desconectar, ePTZ visual (zoom + mover centro), miniatura 1 fps bajo demanda, batería/temperatura, AE/AWB Lock, nombre de cámara y configuración completa."
 }
