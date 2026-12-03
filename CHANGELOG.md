@@ -1,5 +1,11 @@
 # Changelog (Últimos 10 releases)
 
+## v2.2.0 (versionCode 44)
+- **JSON remoto con flag `"force": true`:** al iniciar la app solo aplica el JSON remoto si la sección tiene `"force": true`; en caso contrario se aplica únicamente a demanda al presionar **Recargar** en la app o en la web.
+- **Perfil `default` actualizado:** `1080p`, `25 fps`, keyframe `1s`, `4500 kbps`, lente `back_wide` (trasera wide) y audio `AAC 96k`.
+- **Deduplicación de lentes:** elimina botones duplicados (ej. doble `F1` en Samsung `SM-A715F`) mediante `distinctBy { it.token }`.
+- **Auto-ocultado persistente de barra de navegación:** si la barra de navegación reaparece (ej. al tocar mal el popup de actualización), se vuelve a ocultar automáticamente tras 1.5 s.
+
 ## v2.1.5 (versionCode 43)
 - **Modales web alineados arriba (`flex-start`):** cambiar entre las pestañas `SRT`, `Video / Audio` y `Sistema` mantiene el modal siempre fijo en la misma posición superior.
 

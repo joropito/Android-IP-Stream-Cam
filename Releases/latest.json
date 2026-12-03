@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "2.1.5",
+  "versionCode": 44,
+  "versionName": "2.2.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Alinea los modales web arriba (flex-start) para que cambiar de pestaña en Configuración nunca mueva verticalmente el modal."
+  "notes": "JSON remoto solo se aplica automáticamente al iniciar si tiene 'force: true' (si no, solo a demanda con Recargar); config default actualizada a 1080p 25fps, keyframe 1s, 4500 kbps, trasera wide y AAC 96k; deduplica lentes repetidos (ej. doble F1 en Samsung SM-A715F) y auto-oculta la barra de navegación tras 1.5s si reaparece."
 }
