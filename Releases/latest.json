@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.5.0",
+  "versionCode": 18,
+  "versionName": "1.6.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Consola Web remota embebida (puerto configurable, default 2273): control en vivo sin desconectar, ePTZ visual (zoom + mover centro), miniatura 1 fps bajo demanda, batería/temperatura, AE/AWB Lock, nombre de cámara y configuración completa."
+  "notes": "Discovery UDP automático en LAN cada 30s (puerto 2274) con barra superior en la web para saltar entre cámaras con 1 clic, más botón Preview ON/OFF en la consola web."
 }

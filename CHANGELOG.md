@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v1.6.0 (versionCode 18)
+- Discovery automático en LAN por UDP Broadcast (puerto `2274`, beacon cada 30 s): las cámaras se descubren entre sí y aparecen en la barra superior de la web para cambiar de cámara con 1 clic.
+- Botón **Preview ON/OFF** en la consola web para desactivar la captura de miniaturas y ahorrar CPU.
+
 ## v1.5.0 (versionCode 17)
 - Consola Web remota embebida en el teléfono (puerto configurable, default `2273`, accesible en `http://<IP>:2273` incluso con pantalla apagada/bloqueada).
 - Miniatura en vivo a 1 fps bajo demanda (0% CPU cuando no hay navegador abierto) con **ePTZ visual** (zoom digital + arrastrar para mover el centro del zoom + botón Centrar 1x).
