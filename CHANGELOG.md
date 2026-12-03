@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.7.3 (versionCode 27)
+- **Orientación bloqueada en segundo plano:** desactiva `autoHandleOrientation` en `SrtStream` para respetar siempre la orientación fija del perfil (`landscape`/`portrait`) aunque la app esté en segundo plano y se gire el teléfono.
+
 ## v1.7.2 (versionCode 26)
 - **JSON remoto sin caché de CDN:** `RemoteConfigFetcher` resuelve el último commit SHA en `api.github.com` cuando la URL apunta a `raw.githubusercontent.com`, evitando el retraso de 2–5 min del caché de Fastly al presionar **Recargar**.
 
