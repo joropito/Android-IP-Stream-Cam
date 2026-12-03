@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.1.0 (versionCode 38)
+- **Checklist guiado al iniciar:** verifica automáticamente antes de comenzar todos los requisitos (Cámara/Micrófono/Notificaciones, permiso para instalar actualizaciones APK de esta firma, Mostrar sobre otras apps, Batería sin restricciones y Play Protect desactivado) y guía con accesos directos a cada ajuste faltante.
+
 ## v2.0.4 (versionCode 37)
 - **Calibración `Reset todas`:** agrega botón para resetear el color de todas las cámaras de la Matriz (incluida la cámara patrón).
 - **Versión en el título de cada cámara:** muestra la versión (`vX.Y.Z`) junto al ID en el encabezado de cada tarjeta de la Matriz web.

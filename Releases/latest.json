@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "2.0.4",
+  "versionCode": 38,
+  "versionName": "2.1.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Agrega botón Reset todas en el modal de Auto-Calibración (incluyendo la cámara patrón) y muestra la versión junto al ID en el título de cada cámara en la web."
+  "notes": "Agrega checklist guiado al iniciar la app: verifica Cámara/Micrófono/Notificaciones, permiso para instalar actualizaciones APK, Mostrar sobre otras apps, Batería sin restricciones y Play Protect desactivado, con acceso directo a cada ajuste de Android."
 }
