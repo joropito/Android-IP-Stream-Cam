@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.6.1 (versionCode 19)
+- Auto-updater sin caché de CDN: resuelve el último commit SHA de GitHub (`api.github.com`) y descarga `latest.json` y el APK directo por SHA, evitando la espera de 2–5 min de `raw.githubusercontent.com`.
+
 ## v1.6.0 (versionCode 18)
 - Discovery automático en LAN por UDP Broadcast (puerto `2274`, beacon cada 30 s): las cámaras se descubren entre sí y aparecen en la barra superior de la web para cambiar de cámara con 1 clic.
 - Botón **Preview ON/OFF** en la consola web para desactivar la captura de miniaturas y ahorrar CPU.

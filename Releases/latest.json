@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.6.0",
+  "versionCode": 19,
+  "versionName": "1.6.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Discovery UDP automático en LAN cada 30s (puerto 2274) con barra superior en la web para saltar entre cámaras con 1 clic, más botón Preview ON/OFF en la consola web."
+  "notes": "Auto-updater sin caché CDN: resuelve el último commit SHA de GitHub para detectar y descargar nuevas versiones al instante sin esperar propagación de Fastly."
 }
