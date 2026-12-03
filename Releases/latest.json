@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.6.1",
+  "versionCode": 20,
+  "versionName": "1.6.2",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Auto-updater sin caché CDN: resuelve el último commit SHA de GitHub para detectar y descargar nuevas versiones al instante sin esperar propagación de Fastly."
+  "notes": "Corrige el cambio de cámara/lente en vivo (tanto desde el celular como desde la web): ejecuta siempre en el hilo principal, resetea el recorte ePTZ y solicita keyframe tras onCameraOpened() sin cortar la transmisión."
 }

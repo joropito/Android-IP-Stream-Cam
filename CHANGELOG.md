@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v1.6.2 (versionCode 20)
+- Estabiliza el cambio de cámara/lente en vivo (desde el celular y desde la web): ejecuta `selectLens` en el hilo principal, resetea el recorte ePTZ al cambiar de sensor y aplica anti-banding + `requestKeyframe()` recién en `onCameraOpened()`.
+
 ## v1.6.1 (versionCode 19)
 - Auto-updater sin caché de CDN: resuelve el último commit SHA de GitHub (`api.github.com`) y descarga `latest.json` y el APK directo por SHA, evitando la espera de 2–5 min de `raw.githubusercontent.com`.
 
