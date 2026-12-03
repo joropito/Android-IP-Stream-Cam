@@ -16,7 +16,7 @@
       "keyframeIntervalSec": 1,
       "codec": "H264",
       "orientation": "landscape",
-      "camera": "back_main",
+      "camera": "front_main",
       "adaptiveBitrate": true,
       "autoStart": true,
       "audioMode": "aac_96_mono"
