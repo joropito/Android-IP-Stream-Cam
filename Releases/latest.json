@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.6.4",
+  "versionCode": 23,
+  "versionName": "1.6.5",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige el loop de reconexiones (ignora callbacks onDisconnect obsoletos de motores previos), habilita setForceRender para mantener frames durante el cambio de lente sin cortar SRT, secuencia correctamente lentes físicos en onCameraOpened() y agrega botón Log con modal de los últimos 30 eventos en la web."
+  "notes": "Corrige el crash al operar desde la web (Transmitir, Detener, Mute, Flash, Lente, Zoom, Guardar): todas las acciones y guardados de RemoteWebServer ahora se ejecutan en el hilo principal exactamente igual que en la app, y updateState() siempre despacha a la UI en el hilo principal."
 }

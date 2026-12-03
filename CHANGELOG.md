@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v1.6.5 (versionCode 23)
+- Corrige el crash (`CalledFromWrongThreadException`) al presionar **Transmitir** u otras acciones desde la consola web: todas las operaciones de `RemoteWebServer` (`handleAction` y `handleConfigSave`) ahora se ejecutan en el hilo principal (`runOnMainSync`), exactamente igual que desde la app Android.
+- Hace `updateState()` thread-safe en `SrtStreamingService` para despachar siempre a la UI en el hilo principal.
+
 ## v1.6.4 (versionCode 22)
 - Corrige el loop de reconexiones SRT: cada instancia de `SrtStream` queda asociada a un `engineGeneration` para descartar callbacks `onDisconnect()` obsoletos de motores anteriores.
 - Habilita `setForceRender(true, fps)` en OpenGL para seguir enviando frames al codificador durante el cambio de lente sin provocar desconexión SRT, y secuencia correctamente la apertura de lentes físicos en `onCameraOpened()`.
