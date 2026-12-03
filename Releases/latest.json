@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.3.4",
+  "versionCode": 10,
+  "versionName": "1.3.5",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige el cambio de cámara desde el perfil usando onCameraOpened(), marca la cámara actual en el popup en vivo y unifica los nombres de lentes entre Ajustes y el selector en vivo."
+  "notes": "Recuerda el último perfil usado tras reiniciar, actualizar el APK o recargar el JSON remoto; agrega parámetro opcional forceProfile en el JSON para forzar un perfil."
 }

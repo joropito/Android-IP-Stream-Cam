@@ -1,6 +1,7 @@
 {
   "version": 1,
   "defaultProfile": "default",
+  "forceProfile": "",
   "profiles": [
     {
       "name": "default",

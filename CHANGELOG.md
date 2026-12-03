@@ -1,5 +1,9 @@
 # Changelog (Últimos 10 releases)
 
+## v1.3.5 (versionCode 10)
+- Recuerda siempre el último perfil usado al abrir la app, tras actualizar el APK o al sincronizar el JSON remoto.
+- Agrega el parámetro opcional `"forceProfile"` en el JSON remoto para forzar el cambio a un perfil específico al descargarlo.
+
 ## v1.3.4 (versionCode 9)
 - Corrige el cambio de cámara al guardar un perfil (aplica el lente elegido en `CameraCallbacks.onCameraOpened()` sin condiciones de carrera).
 - El popup de selección de cámara en vivo ahora marca la cámara actualmente activa.
