@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "2.1.4",
+  "versionCode": 43,
+  "versionName": "2.1.5",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Espera siempre 5 segundos antes de apagar/atenuar la pantalla (al iniciar, bloquear o volver a primer plano) y simplifica los chequeos iniciales para avanzar automáticamente paso a paso sin popup de confirmación."
+  "notes": "Alinea los modales web arriba (flex-start) para que cambiar de pestaña en Configuración nunca mueva verticalmente el modal."
 }

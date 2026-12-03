@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.1.5 (versionCode 43)
+- **Modales web alineados arriba (`flex-start`):** cambiar entre las pestañas `SRT`, `Video / Audio` y `Sistema` mantiene el modal siempre fijo en la misma posición superior.
+
 ## v2.1.4 (versionCode 42)
 - **Espera de 5 segundos antes de apagar pantalla:** al iniciar, bloquear o volver a primer plano (`onResume`), la pantalla espera al menos 5 segundos con brillo legible antes de atenuarse a modo OLED.
 - **Chequeos iniciales automáticos paso a paso:** elimina el popup complejo; si falta algún permiso o ajuste, abre directamente el ajuste correspondiente y al volver continúa automáticamente con el siguiente pendiente.
