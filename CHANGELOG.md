@@ -1,5 +1,8 @@
 # Changelog (Últimos 10 releases)
 
+## v2.3.4 (versionCode 52)
+- **Fix definitivo de sobreexposición al calibrar color:** se eliminó `SaturationFilterRender` de RootEncoder 2.8.2 del pipeline OpenGL, cuyo shader GLSL tenía un bug (`gl_FragColor = gl_FragColor + ...`) que duplicaba el brillo de toda la imagen apenas se activaba cualquier ajuste de color.
+
 ## v2.3.3 (versionCode 51)
 - **Compatibilidad con Android 9 (API 28):** baja `minSdk` de 29 a 28 manteniendo `targetSdk = 35` y todas las optimizaciones de Android 10+.
 

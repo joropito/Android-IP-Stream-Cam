@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "2.3.3",
+  "versionCode": 52,
+  "versionName": "2.3.4",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Agrega compatibilidad con Android 9 (API 28) manteniendo targetSdk 35 y el mismo comportamiento en Android 10+."
+  "notes": "Corrige el bug raíz de sobreexposición 2x al calibrar color: elimina el shader defectuoso SaturationFilterRender de RootEncoder 2.8.2 que sumaba la imagen consigo misma."
 }
