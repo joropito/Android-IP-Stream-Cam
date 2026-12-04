@@ -15,10 +15,12 @@
           "name": "default",
           "host": "192.168.11.16",
           "port": 9000,
-          "latencyMs": 20,
+          "latencyMs": 120,
           "streamId": "",
           "passphrase": "",
           "keyLengthBits": 128,
+          "videoEnabled": true,
+          "audioEnabled": true,
           "resolution": "1080p",
           "fps": 25,
           "videoBitrateKbps": 4500,
@@ -27,6 +29,7 @@
           "camera": "back_wide",
           "orientation": "landscape",
           "audioMode": "aac_96_mono",
+          "audioSource": "default",
           "adaptiveBitrate": true
         }
       ]
@@ -44,10 +47,12 @@
           "name": "default",
           "host": "192.168.11.16",
           "port": 9000,
-          "latencyMs": 20,
+          "latencyMs": 120,
           "streamId": "",
           "passphrase": "",
           "keyLengthBits": 128,
+          "videoEnabled": true,
+          "audioEnabled": true,
           "resolution": "1080p",
           "fps": 25,
           "videoBitrateKbps": 4500,
@@ -56,6 +61,7 @@
           "camera": "front_main",
           "orientation": "landscape",
           "audioMode": "aac_96_mono",
+          "audioSource": "default",
           "adaptiveBitrate": true
         }
       ]
@@ -73,10 +79,12 @@
           "name": "default",
           "host": "192.168.11.16",
           "port": 9001,
-          "latencyMs": 20,
+          "latencyMs": 120,
           "streamId": "",
           "passphrase": "",
           "keyLengthBits": 128,
+          "videoEnabled": true,
+          "audioEnabled": true,
           "resolution": "1080p",
           "fps": 25,
           "videoBitrateKbps": 4500,
@@ -85,6 +93,7 @@
           "camera": "front_main",
           "orientation": "landscape",
           "audioMode": "aac_96_mono",
+          "audioSource": "default",
           "adaptiveBitrate": true
         }
       ]

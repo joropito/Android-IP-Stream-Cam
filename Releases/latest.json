@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "2.3.5",
+  "versionCode": 54,
+  "versionName": "2.4.0",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Unifica los modales de Calibrar, Sync Config y Upgrade (tilde Todo/Ninguno, ⇄ invertir, ● LIVE y < Ver con patrón de versión), compacta el modal de Color/CCU en 2 columnas sin scroll y sincroniza sus sliders en vivo al calibrar."
+  "notes": "Separa Video y Audio con tildes independientes (permite modo Solo Audio, Solo Video o ambos), reorganiza Ajustes en 4 pestañas limpias (SRT, Video, Audio, Sistema) en Web y Android sin scroll, y agrega panel en vivo Audio/DSP (NS, AGC, AEC nativos + Ganancia, EQ 3 bandas y vúmetro)."
 }

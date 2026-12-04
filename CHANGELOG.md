@@ -1,5 +1,17 @@
 # Changelog (Últimos 10 releases)
 
+## v2.4.0 (versionCode 54)
+- **Video y Audio independientes (Solo Video / Solo Audio / Ambos):**
+  - Nuevos switches `Habilitar Video` y `Habilitar Audio` en Web, Android y JSON remoto (`videoEnabled`, `audioEnabled`).
+  - En modo **Solo Audio**, usa `NoVideoSource` + `setOnlyAudio(true)` (no abre la cámara física ni envía video por SRT). En modo **Solo Video**, usa `NoAudioSource` + `setOnlyVideo(true)` (no abre el micrófono).
+- **Configuración en 4 pestañas limpias (`SRT` | `Video` | `Audio` | `Sistema`):**
+  - `ABR` pasa a la pestaña `SRT` junto a los parámetros generales de transmisión.
+  - `Audio` suma calidad `AAC 64k / 96k / 128k / 192k` y selector de fuente de micrófono Android (`Default`, `Camcorder`, `Voz`, `Sin procesar`).
+  - Diseño compacto sin scroll en Web (`fitModal()`) y rediseño limpio en Android (`dialog_settings.xml`, con selector `Perfil auto-conectar` en `Sistema`).
+- **Nuevo panel en vivo `Audio / DSP` (`🎙` en cada cámara):**
+  - Efectos hardware nativos de Android en vivo: **NS** (supresión de ruido), **AGC** (control automático de ganancia) y **AEC** (cancelación de eco).
+  - Procesador PCM en tiempo real: **Ganancia** (`-12` a `+18 dB` con limitador suave), **EQ de 3 bandas** (`Graves 120Hz`, `Medios 1kHz`, `Agudos 6kHz`) y **vúmetro en vivo (dBFS)**.
+
 ## v2.3.5 (versionCode 53)
 - **Modales unificados en la Matriz (`Calibrar`, `Sync Config`, `Upgrade`):**
   - Los 3 comparten el mismo diseño compacto con tilde maestro superior (Todo/Ninguno), contador de seleccionadas, botón **⇄** (invertir selección) y **Cancelar**.
