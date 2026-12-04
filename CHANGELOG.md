@@ -1,5 +1,13 @@
 # Changelog (Últimos 10 releases)
 
+## v2.3.5 (versionCode 53)
+- **Modales unificados en la Matriz (`Calibrar`, `Sync Config`, `Upgrade`):**
+  - Los 3 comparten el mismo diseño compacto con tilde maestro superior (Todo/Ninguno), contador de seleccionadas, botón **⇄** (invertir selección) y **Cancelar**.
+  - **Calibrar:** patrón seleccionable, filtro rápido **● LIVE** (solo transmitiendo), **Reset** y **Calibrar** sobre seleccionadas.
+  - **Upgrade:** selector de equipo patrón de versión, filtro rápido **< Ver** (versión menor al patrón) y **Actualizar** sobre seleccionadas.
+  - **Sync Config:** selección individual y **Sync** sobre seleccionadas.
+- **Modal de Color / CCU compacto y sincronizado en vivo:** reorganizado en 2 columnas (3 filas, sin scroll y con auto-escala) y actualización automática de los sliders mientras está abierto al ejecutar **Calibrar** o **Reset**.
+
 ## v2.3.4 (versionCode 52)
 - **Fix definitivo de sobreexposición al calibrar color:** se eliminó `SaturationFilterRender` de RootEncoder 2.8.2 del pipeline OpenGL, cuyo shader GLSL tenía un bug (`gl_FragColor = gl_FragColor + ...`) que duplicaba el brillo de toda la imagen apenas se activaba cualquier ajuste de color.
 

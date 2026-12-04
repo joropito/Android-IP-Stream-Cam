@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "2.3.4",
+  "versionCode": 53,
+  "versionName": "2.3.5",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Corrige el bug raíz de sobreexposición 2x al calibrar color: elimina el shader defectuoso SaturationFilterRender de RootEncoder 2.8.2 que sumaba la imagen consigo misma."
+  "notes": "Unifica los modales de Calibrar, Sync Config y Upgrade (tilde Todo/Ninguno, ⇄ invertir, ● LIVE y < Ver con patrón de versión), compacta el modal de Color/CCU en 2 columnas sin scroll y sincroniza sus sliders en vivo al calibrar."
 }
