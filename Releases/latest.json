@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "2.4.0",
+  "versionCode": 55,
+  "versionName": "2.4.1",
   "apkUrl": "https://raw.githubusercontent.com/joropito/Android-IP-Stream-Cam/main/Releases/SrtCam-latest.apk",
-  "notes": "Separa Video y Audio con tildes independientes (permite modo Solo Audio, Solo Video o ambos), reorganiza Ajustes en 4 pestañas limpias (SRT, Video, Audio, Sistema) en Web y Android sin scroll, y agrega panel en vivo Audio/DSP (NS, AGC, AEC nativos + Ganancia, EQ 3 bandas y vúmetro)."
+  "notes": "Mejora el sistema de dim y bloqueo automático de pantalla: atenúa el brillo a los 5s de inactividad en la pantalla principal (si la vista previa está apagada) y bloquea con pantalla negra OLED a los +10s. Se restablece al tocar la pantalla o abrir cualquier diálogo."
 }
