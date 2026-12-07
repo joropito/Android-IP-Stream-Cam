@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — SRT LinkCam</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e6e8ee;
+      --muted: #9aa3b2;
+      --accent: #3b82f6;
+      --border: #262b36;
+      --badge-bg: rgba(59, 130, 246, 0.14);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9;
+        --card: #ffffff;
+        --text: #141821;
+        --muted: #596375;
+        --accent: #2563eb;
+        --border: #e2e6ee;
+        --badge-bg: rgba(37, 99, 235, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 32px;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 24px 18px; }
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .summary-box {
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.18rem;
+      color: var(--text);
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    [data-lang="es"] { display: none; }
+    body.es [data-lang="en"] { display: none; }
+    body.es [data-lang="es"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>SRT LinkCam — Privacy Policy</h1>
+        <p class="subtitle">
+          Package: <code>com.glamsi.srtlinkcam</code> &bull; Developer: Glamsi &bull; Effective Date: December 7, 2026
+        </p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-en" class="active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-es" type="button" onclick="setLang('es')">Español</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <section data-lang="en">
+      <div class="summary-box">
+        <strong>Summary:</strong> SRT LinkCam does <strong>not</strong> collect, store, sell, or share any personal data. There are no user accounts, no analytics, no advertising SDKs, and no developer-operated servers. All video, audio, and settings stay strictly between your device and the SRT endpoint you configure.
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy describes how <strong>SRT LinkCam</strong> (package ID <code>com.glamsi.srtlinkcam</code>), published by <strong>Glamsi</strong>, handles device permissions and information. By using SRT LinkCam, you understand that the application operates as a standalone live camera/audio encoder over the Secure Reliable Transport (SRT) protocol.
+      </p>
+
+      <h2>2. Data Collection and Sharing</h2>
+      <p>
+        SRT LinkCam <strong>does not collect, transmit, sell, or share</strong> any personal or sensitive user data with the developer or any third party.
+      </p>
+      <ul>
+        <li>No account registration or login is required.</li>
+        <li>No advertising networks, behavioral tracking, analytics, or third-party crash-reporting SDKs are included in the app.</li>
+        <li>The developer does not operate any backend servers that receive your video, audio, logs, or configuration.</li>
+      </ul>
+
+      <h2>3. Device Permissions and How They Are Used</h2>
+      <p>SRT LinkCam requests only the Android permissions required for live SRT streaming:</p>
+      <ul>
+        <li>
+          <strong>Camera (<code>CAMERA</code>, <code>FOREGROUND_SERVICE_CAMERA</code>):</strong> Used solely to display the live camera preview and encode video (H.264 / H.265) when you actively start a stream. Video is sent directly over SRT only to the destination host/IP and port you configure (such as OBS Studio, vMix, or your own SRT receiver).
+        </li>
+        <li>
+          <strong>Microphone (<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> Used solely to capture live audio while streaming, apply optional on-device DSP processing (gain, equalizer, noise gate, low-cut filter), and transmit the audio with your video stream to your configured SRT receiver.
+        </li>
+        <li>
+          <strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly to transmit your SRT stream to your configured destination, serve an optional local-network (LAN) web control panel for remote camera control on the same Wi-Fi/LAN, discover other SRT LinkCam peers on your local network, and optionally fetch a user-configured JSON preset file over HTTPS (disabled by default).
+        </li>
+        <li>
+          <strong>Foreground Service, Wake Lock &amp; Notifications (<code>FOREGROUND_SERVICE</code>, <code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code>):</strong> Used to keep an active SRT stream running reliably while displaying an ongoing notification showing stream status and a quick Stop action.
+        </li>
+      </ul>
+
+      <h2>4. Local Storage and Identifiers</h2>
+      <ul>
+        <li>All stream profiles, camera/audio preferences, and diagnostic logs are stored <strong>locally on your device</strong> in app-private storage (Android cloud backup is disabled via <code>allowBackup="false"</code>).</li>
+        <li>SRT LinkCam generates a random per-installation identifier (UUID) stored locally solely to distinguish devices on your local network. It does not access hardware serial numbers, IMEI, Advertising ID, or <code>ANDROID_ID</code>.</li>
+        <li>You can delete all locally stored settings and logs at any time by clearing the app's storage in Android Settings or uninstalling the app.</li>
+      </ul>
+
+      <h2>5. Security and User-Configured Destinations</h2>
+      <p>
+        SRT LinkCam supports optional SRT passphrase encryption (AES) for your live stream and enforces HTTPS for optional remote configuration URLs. Because you choose the destination SRT server or IP address, you are responsible for ensuring the security and privacy practices of the receiver and network you stream to.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        SRT LinkCam does not knowingly collect any personal information from anyone, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction).
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy if app functionality or legal requirements change. Any updates will be published on this page with an updated effective date.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        If you have questions or requests regarding this Privacy Policy, you can contact the developer via the support page at
+        <a href="https://github.com/joropito/Android-IP-Stream-Cam/issues" target="_blank" rel="noopener noreferrer">github.com/joropito/Android-IP-Stream-Cam/issues</a>
+        or through the developer contact email listed on the SRT LinkCam Google Play Store listing.
+      </p>
+    </section>
+
+    <!-- ESPAÑOL -->
+    <section data-lang="es">
+      <div class="summary-box">
+        <strong>Resumen:</strong> SRT LinkCam <strong>no</strong> recopila, almacena, vende ni comparte datos personales. No requiere cuentas, no incluye analíticas ni publicidad, y no utiliza servidores del desarrollador. Todo el video, audio y configuración permanece únicamente entre tu dispositivo y el servidor SRT que vos configurás.
+      </div>
+
+      <h2>1. Descripción general</h2>
+      <p>
+        Esta Política de Privacidad explica cómo <strong>SRT LinkCam</strong> (ID de paquete <code>com.glamsi.srtlinkcam</code>), publicada por <strong>Glamsi</strong>, utiliza los permisos del dispositivo. La aplicación funciona como un codificador independiente de cámara y audio en vivo mediante el protocolo SRT (Secure Reliable Transport).
+      </p>
+
+      <h2>2. Recopilación y uso compartido de datos</h2>
+      <p>
+        SRT LinkCam <strong>no recopila, transmite, vende ni comparte</strong> datos personales ni sensibles con el desarrollador ni con terceros.
+      </p>
+      <ul>
+        <li>No requiere registro ni inicio de sesión.</li>
+        <li>No incluye SDKs de publicidad, rastreo, analíticas ni reportes de fallos de terceros.</li>
+        <li>El desarrollador no opera servidores propios que reciban tu video, audio, registros o configuraciones.</li>
+      </ul>
+
+      <h2>3. Permisos del dispositivo y finalidad</h2>
+      <p>SRT LinkCam solicita únicamente los permisos de Android necesarios para transmitir en vivo por SRT:</p>
+      <ul>
+        <li>
+          <strong>Cámara (<code>CAMERA</code>, <code>FOREGROUND_SERVICE_CAMERA</code>):</strong> Se utiliza únicamente para mostrar la vista previa y codificar video en vivo (H.264 / H.265) cuando iniciás una transmisión. El video se envía directamente por SRT solo al host/IP y puerto que configuraste (por ejemplo OBS Studio, vMix o tu propio receptor SRT).
+        </li>
+        <li>
+          <strong>Micrófono (<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> Se utiliza únicamente para capturar audio en vivo durante la transmisión, aplicar procesamiento DSP local opcional (ganancia, ecualizador, compuerta de ruido, filtro pasa-altos) y enviarlo junto con el video a tu receptor SRT.
+        </li>
+        <li>
+          <strong>Acceso a red (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Se utiliza exclusivamente para enviar el flujo SRT a tu destino configurado, ofrecer un panel web opcional en tu red local (LAN) para control remoto desde otro dispositivo en el mismo Wi-Fi/LAN, descubrir otras instancias de SRT LinkCam en la red local y, opcionalmente, descargar un archivo JSON de configuración por HTTPS si vos configurás una URL (desactivado por defecto).
+        </li>
+        <li>
+          <strong>Servicio en primer plano, Wake Lock y notificaciones (<code>FOREGROUND_SERVICE</code>, <code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code>):</strong> Mantiene estable la transmisión activa y muestra una notificación permanente con el estado del stream y un botón rápido para detenerlo.
+        </li>
+      </ul>
+
+      <h2>4. Almacenamiento local e identificadores</h2>
+      <ul>
+        <li>Todos los perfiles, ajustes de cámara/audio y logs de diagnóstico se guardan <strong>exclusivamente de forma local</strong> en el almacenamiento privado de la app (la copia de seguridad en la nube de Android está desactivada con <code>allowBackup="false"</code>).</li>
+        <li>La app genera un identificador aleatorio por instalación (UUID) guardado localmente solo para diferenciar dispositivos en tu red local. No accede al número de serie, IMEI, ID de publicidad ni a <code>ANDROID_ID</code>.</li>
+        <li>Podés eliminar todas las configuraciones y logs locales en cualquier momento borrando los datos de la aplicación desde los Ajustes de Android o desinstalándola.</li>
+      </ul>
+
+      <h2>5. Seguridad y destinos configurados por el usuario</h2>
+      <p>
+        SRT LinkCam admite cifrado SRT opcional mediante frase de paso (AES) y exige HTTPS para URLs opcionales de configuración remota. Dado que el usuario elige el servidor o dirección IP de destino, el usuario es responsable de la seguridad y privacidad del receptor al que transmite.
+      </p>
+
+      <h2>6. Privacidad de menores</h2>
+      <p>
+        SRT LinkCam no recopila deliberadamente información personal de ninguna persona, incluidos menores de 13 años (o la edad mínima aplicable en su jurisdicción).
+      </p>
+
+      <h2>7. Cambios en esta política</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad si cambian las funciones de la app o los requisitos legales. Cualquier cambio se publicará en esta misma página con su nueva fecha de vigencia.
+      </p>
+
+      <h2>8. Contacto</h2>
+      <p>
+        Si tenés consultas sobre esta Política de Privacidad, podés comunicarte con el desarrollador a través de
+        <a href="https://github.com/joropito/Android-IP-Stream-Cam/issues" target="_blank" rel="noopener noreferrer">github.com/joropito/Android-IP-Stream-Cam/issues</a>
+        o mediante el correo de contacto del desarrollador publicado en la ficha de SRT LinkCam en Google Play Store.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Glamsi &bull; SRT LinkCam (<code>com.glamsi.srtlinkcam</code>)
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('es', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
